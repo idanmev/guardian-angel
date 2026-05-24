@@ -1,0 +1,11 @@
+{
+    "name": "guardian-angel",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "esbuild content/index.js --bundle --outfile=dist/content.js --format=iife --target=chrome120",
+        "watch": "esbuild content/index.js --bundle --outfile=dist/content.js --format=iife --target=chrome120 --watch"
+    },
+    "devDependencies": {
+        "esbuild": "^0.20.0"
+    }
+}

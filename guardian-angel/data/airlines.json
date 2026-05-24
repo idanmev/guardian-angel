@@ -1,0 +1,137 @@
+{
+    "wizzair": {
+        "domains": [
+            "wizzair.com"
+        ],
+        "checkInPathPattern": "/check-in",
+        "freeWindowHours": 24,
+        "timezoneSource": "origin_airport",
+        "freeSeatExists": true,
+        "fareLimitations": [],
+        "preTickedPatterns": [
+            "travel insurance",
+            "wizz flex",
+            "wizz priority"
+        ],
+        "language": "en",
+        "trapType": "forced_selection",
+        "minSavingsEstimate": 8,
+        "currency": "EUR",
+        "guardianEnabled": true,
+        "waitRequired": true
+    },
+    "ryanair": {
+        "domains": [
+            "ryanair.com",
+            "ryanair.it",
+            "ryanair.de",
+            "ryanair.es"
+        ],
+        "checkInPathPattern": "/check-in",
+        "freeWindowHours": 48,
+        "timezoneSource": "origin_airport",
+        "freeSeatExists": true,
+        "fareLimitations": [],
+        "preTickedPatterns": [
+            "travel insurance",
+            "priority boarding"
+        ],
+        "language": "en",
+        "trapType": "buried_option",
+        "minSavingsEstimate": 10,
+        "currency": "EUR",
+        "guardianEnabled": true,
+        "waitRequired": false
+    },
+    "easyjet": {
+        "domains": [
+            "easyjet.com",
+            "easyjet.de",
+            "easyjet.it",
+            "easyjet.fr"
+        ],
+        "checkInPathPattern": "/check-in",
+        "freeWindowHours": 30,
+        "timezoneSource": "origin_airport",
+        "freeSeatExists": true,
+        "fareLimitations": [],
+        "preTickedPatterns": [
+            "travel insurance",
+            "speedy boarding"
+        ],
+        "language": "en",
+        "trapType": "buried_option",
+        "minSavingsEstimate": 9,
+        "currency": "EUR",
+        "guardianEnabled": true,
+        "waitRequired": false
+    },
+    "elal": {
+        "domains": [
+            "elal.co.il",
+            "elal.com",
+            "elal.eu"
+        ],
+        "checkInPathPattern": "/check-in",
+        "timezoneSource": "origin_airport",
+        "freeSeatExists": false,
+        "fareLimitations": [
+            "flex"
+        ],
+        "preTickedPatterns": [
+            "ביטוח נסיעות",
+            "ארוחה",
+            "עדיפות עלייה למטוס"
+        ],
+        "language": "he",
+        "trapType": "pretick_only",
+        "minSavingsEstimate": 45,
+        "currency": "ILS",
+        "guardianEnabled": false,
+        "waitRequired": false
+    },
+    "arkia": {
+        "domains": [
+            "arkia.co.il",
+            "arkia.com"
+        ],
+        "checkInPathPattern": "/check-in",
+        "freeWindowHours": 3,
+        "timezoneSource": "origin_airport",
+        "freeSeatExists": true,
+        "fareLimitations": [
+            "basic"
+        ],
+        "preTickedPatterns": [
+            "ביטוח נסיעות",
+            "בחירת מושב"
+        ],
+        "language": "he",
+        "trapType": "forced_selection",
+        "minSavingsEstimate": 35,
+        "currency": "ILS",
+        "guardianEnabled": true,
+        "waitRequired": true
+    },
+    "israir": {
+        "domains": [
+            "israir.co.il",
+            "israirairlines.com",
+            "israir.com"
+        ],
+        "checkInPathPattern": "/check-in",
+        "freeWindowHours": 3,
+        "timezoneSource": "origin_airport",
+        "freeSeatExists": true,
+        "fareLimitations": [],
+        "preTickedPatterns": [
+            "ביטוח נסיעות"
+        ],
+        "language": "he",
+        "trapType": "forced_selection",
+        "minSavingsEstimate": 30,
+        "currency": "ILS",
+        "guardianEnabled": true,
+        "waitRequired": true
+    }
+}

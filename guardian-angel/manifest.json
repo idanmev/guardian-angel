@@ -1,0 +1,86 @@
+{
+    "manifest_version": 3,
+    "name": "Yosale",
+    "version": "1.0.0",
+    "description": "Protects you from dark patterns and time-based traps on low-cost airline websites.",
+    "permissions": [
+        "storage",
+        "alarms",
+        "notifications",
+        "activeTab",
+        "tabs"
+    ],
+    "background": {
+        "service_worker": "background/service-worker.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.wizzair.com/*",
+                "*://*.ryanair.com/*",
+                "*://*.ryanair.it/*",
+                "*://*.ryanair.de/*",
+                "*://*.ryanair.es/*",
+                "*://*.easyjet.com/*",
+                "*://*.easyjet.de/*",
+                "*://*.easyjet.it/*",
+                "*://*.easyjet.fr/*",
+                "*://*.elal.co.il/*",
+                "*://*.elal.com/*",
+                "*://*.elal.eu/*",
+                "*://*.arkia.co.il/*",
+                "*://*.arkia.com/*",
+                "*://*.israir.co.il/*",
+                "*://*.israirairlines.com/*",
+                "*://*.israir.com/*"
+            ],
+            "js": [
+                "dist/content.js"
+            ],
+            "css": [],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_popup": "popup/popup.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "data/airlines.json",
+                "data/airports.json",
+                "data/i18n/en.json",
+                "data/i18n/he.json"
+            ],
+            "matches": [
+                "*://*.wizzair.com/*",
+                "*://*.ryanair.com/*",
+                "*://*.ryanair.it/*",
+                "*://*.ryanair.de/*",
+                "*://*.ryanair.es/*",
+                "*://*.easyjet.com/*",
+                "*://*.easyjet.de/*",
+                "*://*.easyjet.it/*",
+                "*://*.easyjet.fr/*",
+                "*://*.elal.co.il/*",
+                "*://*.elal.com/*",
+                "*://*.elal.eu/*",
+                "*://*.arkia.co.il/*",
+                "*://*.arkia.com/*",
+                "*://*.israir.co.il/*",
+                "*://*.israirairlines.com/*",
+                "*://*.israir.com/*"
+            ]
+        }
+    ]
+}
